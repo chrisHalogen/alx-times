@@ -129,7 +129,7 @@ function Login() {
     <div className="login-page">
       <div className="inner-container">
         <Link to="/" className="logo-container">
-          <img src="/assets/alx-times-logo-white.png" alt="Logo" />
+          <img src="/assets/infoza-logo-white.png" alt="Logo" />
         </Link>
         <div className="form-container">
           <p>Kindly fill the form below to log into your account.</p>

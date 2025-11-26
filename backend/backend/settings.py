@@ -183,7 +183,7 @@ EMAIL_HOST_USER = ""
 EMAIL_HOST_PASSWORD = ""
 
 # Default from email address
-DEFAULT_FROM_EMAIL = "hello@alxtimes.com"
+DEFAULT_FROM_EMAIL = "hello@InfoZa.com"
 
 
 SITE_ID = 1  # Required for email activation links
@@ -231,4 +231,4 @@ SIMPLE_JWT = {
 }
 
 DOMAIN = "localhost:3000"
-SITE_NAME = "ALX Times"
+SITE_NAME = "InfoZA"

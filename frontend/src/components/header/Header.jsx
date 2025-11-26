@@ -91,7 +91,7 @@ function Header() {
       <div className="mobile-menu">
         <div className="inner-container">
           <Link to="/" className="logo-container">
-            <img src="/assets/alx-times-logo-black.png" alt="Logo" />
+            <img src="/assets/InfoZA-logo-black.png" alt="Logo" />
           </Link>
 
           <div className="toggle-container" onClick={toggleMenu}>
@@ -109,7 +109,7 @@ function Header() {
             <FaSearch />
           </div>
           <Link to="/" className="logo-container">
-            <img src="/assets/alx-times-logo-white.png" alt="Logo" />
+            <img src="/assets/InfoZA-logo-white.png" alt="Logo" />
           </Link>
           <nav>
             <ul>

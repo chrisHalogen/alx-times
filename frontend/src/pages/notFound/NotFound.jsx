@@ -7,7 +7,7 @@ function NotFound() {
     <div className="not-found">
       <div className="inner-container">
         <Link to="/" className="logo-container">
-          <img src="/assets/alx-times-logo-white.png" alt="Logo" />
+          <img src="/assets/infoza-logo-white.png" alt="Logo" />
         </Link>
         <div className="form-container">
           <p>The page you are looking for cannot be found</p>

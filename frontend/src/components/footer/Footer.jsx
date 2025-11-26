@@ -9,14 +9,14 @@ function Footer() {
         <div className="inner-container">
           <div className="col1">
             <Link to="/" className="logo-container">
-              <img src="/assets/alx-times-logo-white.png" alt="Logo" />
+              <img src="/assets/infoza-logo-white.png" alt="Logo" />
             </Link>
             <p>Empowering Minds, One Story at a Time.</p>
           </div>
           <div className="col2">
             <h2>About</h2>
             <p>
-              ALX Times is a dynamic project designed to keep users informed,
+              InfoZA is a dynamic project designed to keep users informed,
               organized, and connected. Built with a focus on performance and
               usability, it delivers seamless access to the latest information
               while maintaining simplicity....{" "}
@@ -50,7 +50,7 @@ function Footer() {
             <h2>Contact Us</h2>
             <p>
               We'd love to hear from you! Whether you have a question, feedback,
-              or need support, the ALX Times team is here to help.
+              or need support, the InfoZA team is here to help.
             </p>
             <Link to="/contact">Contact Us</Link>
           </div>
@@ -59,9 +59,12 @@ function Footer() {
       <div className="footer-credit">
         <div className="content">
           <p>
-            ALX Sprint Specialization Final Project Built by{" "}
-            <Link to="https://github.com/chrisHalogen">Christian Chi</Link> &{" "}
-            <Link to="https://github.com/mooreArrqs">Amanda Nxumalo</Link>
+            InfoZA Final Project Built by{" "}
+            <Link to="https://github.com/mooreArrqs">Amanda Nxumalo</
+            Link> ,{" "}
+            <Link to="https://github.com/Gabsile">Gabisile Nhlabathi</
+            Link> &{" "}
+            <Link to="https://github.com/Nomfundo-Ntuli">Nomfundo Ntuli</Link>
           </p>
         </div>
       </div>

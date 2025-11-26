@@ -34,8 +34,8 @@ function Home() {
       <Header />
       <Hero
         imageBGurl="/assets/home-hero-img.jpg"
-        title={"ALX TIMES"}
-        subtitle={`Stay informed, explore new perspectives, and never miss a beat with ALX Times — Your source for timely updates, expert opinions, and in-depth analysis.`}
+        title={"InfoZA"}
+        subtitle={`Stay informed, explore new perspectives, and never miss a beat with InfoZA — Your source for timely updates, expert opinions, and in-depth analysis.`}
       />
 
       <div className="page-content-container">
@@ -103,12 +103,12 @@ function Home() {
               <Link to="/about">Learn More</Link>
             </div>
             <p style={{ marginTop: "1.5rem" }}>
-              ALX Times is a dynamic project designed to keep users informed,
+              InfoZA is a dynamic project designed to keep users informed,
               organized, and connected. Built with a focus on performance and
               usability, it delivers seamless access to the latest information
               while maintaining simplicity. This platform is the culmination of
-              months of learning, dedication, and hands-on experience in the ALX
-              Software Engineering Program. It embodies the principles of
+              months of learning, dedication, and hands-on experience in the GirlCode
+              Digital Skill Employment Accelerator Program. It embodies the principles of
               practical software development, teamwork, and problem-solving -
               all of which were key pillars throughout the journey.
             </p>

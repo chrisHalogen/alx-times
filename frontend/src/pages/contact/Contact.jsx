@@ -11,13 +11,13 @@ function Contact() {
       <Hero
         imageBGurl="/assets/contact-hero-img.jpg"
         title={"Contact Us"}
-        // subtitle={`Search Term: ${searchTerm}`}
+      // subtitle={`Search Term: ${searchTerm}`}
       />
       <div className="page-content-container">
         <div className="page-content">
           <p>
             We'd love to hear from you! Whether you have a question, feedback,
-            or need support, the ALX Times team is here to help. Get in touch
+            or need support, the InfoZA team is here to help. Get in touch
             with us through any of the channels below:
           </p>
           <br />
@@ -32,7 +32,7 @@ function Contact() {
                   Feel free to reach out to us via email for inquiries or
                   assistance:
                 </p>
-                <Link to="mailto:info@alxtimes.com">info@alxtimes.com</Link>
+                <Link to="mailto:info@infoza.com">info@infoza.com</Link>
               </div>
             </div>
             <div className="single-icon">
@@ -58,7 +58,7 @@ function Contact() {
                   Have an idea to improve our platform? We'd love to hear from
                   you:
                 </p>
-                <Link to="mailto:admin@alxtimes.com">admin@alxtimes.com</Link>
+                <Link to="mailto:admin@infoza.com">admin@infoza.com</Link>
               </div>
             </div>
           </div>
@@ -67,7 +67,7 @@ function Contact() {
           <h2>Feedback & Suggestions</h2>
           <p>
             We value your input! If you have any ideas or suggestions to improve
-            ALX Time, please let us know through our feedback form or email.
+            InfoZA, please let us know through our feedback form or email.
             Thank you for supporting us! We look forward to connecting with you.
           </p>
         </div>
